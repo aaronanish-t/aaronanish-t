@@ -17,15 +17,15 @@
 - **[Studeo](https://github.com/aaronanish-t/studeo)** · [live](https://studeo-eight.vercel.app) · [demo, no login](https://studeo-eight.vercel.app/preview)<br>
   Syncs SRM attendance, marks and timetables; tells you how many classes you can still skip and intersects friends' timetables to find shared free hours.<br>
   <sub>Next.js · TypeScript · Prisma · PostgreSQL</sub>
+- **[ssm-from-scratch](https://github.com/aaronanish-t/ssm-from-scratch)**<br>
+  Mamba-2 written from scratch and compared with a Transformer, a hybrid and a liquid network at matched size, over three seeds each. Mamba-2 reached 2.28 bits per character on Malayalam text against the Transformer's 2.70.<br>
+  <sub>Python · PyTorch</sub>
+- **[job-scam-detector](https://github.com/aaronanish-t/job-scam-detector)**<br>
+  Flags fraudulent job and internship postings with a calibrated probability and the words that drove it. Test PR-AUC 0.886 on the EMSCAD dataset, served with FastAPI.<br>
+  <sub>Python · scikit-learn · FastAPI · Docker</sub>
 - **[repo2readme](https://github.com/aaronanish-t/repo2readme)** · [live](https://repo2readme.onrender.com)<br>
   Point it at a GitHub repo and it writes a README with a Mermaid architecture diagram. Uses tree-sitter extraction, a two-pass map-reduce over the code with Claude, then verifies the output against the source.<br>
   <sub>Python · tree-sitter · Anthropic API · FastAPI · Docker</sub>
-- **[malayalam-transformer](https://github.com/aaronanish-t/malayalam-transformer)**<br>
-  A character-level GPT trained on Malayalam Wikipedia, with attention, tokenizer and training loop written from scratch. Includes an ablation table of six runs, each changing one setting, plus an orthography checker that scores generated text.<br>
-  <sub>Python · PyTorch</sub>
-- **[CommitCamp](https://github.com/aaronanish-t/commitcamp)**<br>
-  A place to make your first open-source contribution: live good-first-issues, plus coding challenges where CI checks every solution PR against the tests.<br>
-  <sub>Next.js · TypeScript · GitHub Actions</sub>
 - **[Claimcheck](https://github.com/aaronanish-t/claimcheck)**<br>
   A browser extension that shows whether a GitHub issue is already claimed or has a PR, and what the repo's AI and PR policy says.<br>
   <sub>JavaScript · Browser extension</sub>
@@ -33,13 +33,13 @@
 ## Tech stack
 
 **Languages**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Web**<br>
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Browser Extensions](https://img.shields.io/badge/Browser_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
 
 **Data, ML and AI**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Z3 SMT solver](https://img.shields.io/badge/Z3_SMT_solver-5C2D91?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![tree-sitter](https://img.shields.io/badge/tree--sitter-3D6117?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Z3 SMT solver](https://img.shields.io/badge/Z3_SMT_solver-5C2D91?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![tree-sitter](https://img.shields.io/badge/tree--sitter-3D6117?style=for-the-badge)
 
 **Testing and shipping**<br>
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
