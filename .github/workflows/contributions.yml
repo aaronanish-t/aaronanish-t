@@ -1,4 +1,4 @@
-name: Generate snake
+name: Contribution count
 
 on:
   schedule:
@@ -15,19 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
       - name: Generate contribution count
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOGIN: ${{ github.repository_owner }}
         run: |
-          sudo chown -R "$(id -u)" dist # snk writes dist/ as root
+          mkdir -p dist
           year=$(date -u +%Y)
           count=$(gh api graphql \
             -f query='query($login:String!,$from:DateTime!){user(login:$login){contributionsCollection(from:$from){contributionCalendar{totalContributions}}}}' \
