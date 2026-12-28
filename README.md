@@ -23,9 +23,6 @@
 - **[job-scam-detector](https://github.com/aaronanish-t/job-scam-detector)**<br>
   Flags fraudulent job and internship postings with a calibrated probability and the words that drove it. Test PR-AUC 0.886 on the EMSCAD dataset, served with FastAPI.<br>
   <sub>Python · scikit-learn · FastAPI · Docker</sub>
-- **[repo2readme](https://github.com/aaronanish-t/repo2readme)** · [live](https://repo2readme.onrender.com)<br>
-  Point it at a GitHub repo and it writes a README with a Mermaid architecture diagram. Uses tree-sitter extraction, a two-pass map-reduce over the code with Claude, then verifies the output against the source.<br>
-  <sub>Python · tree-sitter · Anthropic API · FastAPI · Docker</sub>
 - **[Claimcheck](https://github.com/aaronanish-t/claimcheck)**<br>
   A browser extension that shows whether a GitHub issue is already claimed or has a PR, and what the repo's AI and PR policy says.<br>
   <sub>JavaScript · Browser extension</sub>
